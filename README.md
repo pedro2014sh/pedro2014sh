@@ -80,7 +80,7 @@ Y manejo herramientas como **IntelliJ IDEA, Visual Studio Code, Git y GitHub**, 
 ## 🤝 Conectemos
 
 <div align="left">
-  <a href="https://www.linkedin.com/in/pedro-rafael-montes-diaz-188a5a32a/" target="_blank">
+  <a href="www.linkedin.com/in/pedro-rafael-montes-diaz-9035263a3" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-pedro--rafael--montes--díaz-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
 </div>
